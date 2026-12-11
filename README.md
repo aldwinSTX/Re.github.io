@@ -2,7 +2,6 @@ Erin this is a Test
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Garlic Butter Shrimp</title>
 </head>
 <body>
 <h1>Garlic Butter Shrimp</h1>
